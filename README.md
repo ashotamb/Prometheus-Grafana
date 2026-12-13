@@ -220,23 +220,23 @@ docker compose ps
 
 **Скриншот 1. `docker compose ps` — три запущенных контейнера**
 
-`![docker compose ps](screenshots/01-compose-ps.png)`
+![docker compose ps](screenshots/01-compose-ps.png)
 
 **Скриншот 2. `http://localhost:8000/metrics` — пользовательские метрики**
 
-`![metrics endpoint](screenshots/02-metrics-endpoint.png)`
+![metrics endpoint](screenshots/02-metrics-endpoint.png)
 
 **Скриншот 3. Prometheus → Status → Targets — состояние UP**
 
-`![prometheus targets](screenshots/03-prometheus-targets.png)`
+![prometheus targets](screenshots/03-prometheus-targets.png)
 
 **Скриншот 4. Результат PromQL-запроса в Prometheus**
 
-`![prometheus query](screenshots/04-prometheus-query.png)`
+![prometheus query](screenshots/04-prometheus-query.png)
 
 **Скриншот 5. Grafana — успешная проверка источника данных Prometheus**
 
-`![grafana datasource](screenshots/05-grafana-datasource.png)`
+![grafana datasource](screenshots/05-grafana-datasource.png)
 
 ## 7. PromQL-запросы, использованные в работе
 
