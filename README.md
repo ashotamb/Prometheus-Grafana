@@ -238,10 +238,6 @@ docker compose ps
 
 `![grafana datasource](screenshots/05-grafana-datasource.png)`
 
-**Скриншот 6. Итоговый дашборд Grafana со всеми панелями**
-
-`![grafana dashboard](screenshots/06-grafana-dashboard.png)`
-
 ## 7. PromQL-запросы, использованные в работе
 
 | Запрос | Назначение |
